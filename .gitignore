@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Playwright output
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# TypeScript build output
+dist/
+*.tsbuildinfo
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.log
